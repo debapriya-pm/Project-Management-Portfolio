@@ -18,7 +18,7 @@ The application was run in PyCharm and tested with the following scenarios:
 - Checking that division by zero is prevented
 - Exiting the application successfully
 
-A genuine PyCharm execution screenshot will be embedded here once the original image is uploaded in its binary format.
+![Healthcare Operations Command Center running in PyCharm](Screenshot%202026-12-06%20191009.png)
 
 ## 3. Business Scenario
 
