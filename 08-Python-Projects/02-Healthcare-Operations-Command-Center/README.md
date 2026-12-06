@@ -11,9 +11,14 @@ It demonstrates how Python fundamentals can be applied to simple operational sce
 
 ## 2. Execution Evidence
 
-The following screenshot shows the application running in PyCharm and calculating completed case volume from user-entered weekly figures.
+The application was run in PyCharm and tested with the following scenarios:
 
-![Healthcare Operations Command Center running in PyCharm](../../Images/healthcare-operations-command-center.webp)
+- Adding weekly completed-case figures
+- Calculating total clinic service capacity
+- Checking that division by zero is prevented
+- Exiting the application successfully
+
+A genuine PyCharm execution screenshot will be embedded here once the original image is uploaded in its binary format.
 
 ## 3. Business Scenario
 
