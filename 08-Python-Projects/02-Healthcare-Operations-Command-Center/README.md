@@ -9,13 +9,19 @@ It demonstrates how Python fundamentals can be applied to simple operational sce
 
 > **Note:** This is a learning project using fictional data. It is not connected to real patient records or healthcare systems.
 
-## 2. Business Scenario
+## 2. Execution Evidence
+
+The following screenshot shows the application running in PyCharm and calculating completed case volume from user-entered weekly figures.
+
+![Healthcare Operations Command Center running in PyCharm](../../../Images/healthcare-operations-command-center.webp)
+
+## 3. Business Scenario
 
 Imagine coordinating operations across multiple healthcare clinics. You need a lightweight tool to perform routine calculations without manually working through each figure.
 
 The application provides four operations through an interactive menu.
 
-## 3. Key Features
+## 4. Key Features
 
 | Operation | What it does |
 |---|---|
@@ -26,7 +32,7 @@ The application provides four operations through an interactive menu.
 | Input check | Prevents division by zero |
 | Interactive menu | Allows repeated calculations until the user exits |
 
-## 4. Sample Calculations
+## 5. Sample Calculations
 
 **Completed cases**
 
@@ -51,7 +57,7 @@ The application provides four operations through an interactive menu.
 - Working days: `5`
 - Output: `100.0` cases per day
 
-## 5. Python Concepts Practised
+## 6. Python Concepts Practised
 
 - `while` and `for` loops
 - `if`, `elif`, and `else` conditional statements
@@ -66,7 +72,7 @@ The application provides four operations through an interactive menu.
 - f-strings for formatted output
 - `break` to exit a loop
 
-## 6. Technology
+## 7. Technology
 
 - **Language:** Python
 - **IDE:** PyCharm
@@ -74,7 +80,7 @@ The application provides four operations through an interactive menu.
 
 No third-party packages are required.
 
-## 7. Run the Project
+## 8. Run the Project
 
 1. Download or clone this repository.
 2. Open the project folder in PyCharm or another Python IDE.
@@ -82,11 +88,11 @@ No third-party packages are required.
 4. Select an operation from the menu and enter the requested values.
 5. Enter `s` when prompted to stop the application.
 
-## 8. Learning Objective
+## 9. Learning Objective
 
 The goal of this project was to consolidate beginner Python concepts by applying them to a practical, fictional healthcare operations scenario. It is part of an ongoing learning journey connecting healthcare operations, project management, and technology.
 
-## 9. Potential Future Enhancements
+## 10. Potential Future Enhancements
 
 - Store operational inputs and results in files.
 - Generate simple operational summaries.
