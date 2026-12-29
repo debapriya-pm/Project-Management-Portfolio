@@ -71,11 +71,11 @@ The analysis includes:
 ## Project Files
 
 - [Database backup](Database/Healthcare_Implementation_Database.sql) — SQL schema, relationships and sample records.
-- [ERD image](ERD/Healthcare_Implementation_ERD.png) — visual representation of the relational model.
+- [ERD image](ERD/Healthcare_Implementation_ERD.svg) — visual representation of the relational model.
 - [MySQL Workbench model](ERD/Healthcare_Implementation_Model.mwb) — editable data model.
 - [Reports](Reports/) — supporting SQL analysis and portfolio outputs.
 
-The supporting files will be added to these locations as they are uploaded.
+The SQL database export, ERD diagram and editable MySQL Workbench model are included in the folders above.
 
 ## Tools and Technologies
 
