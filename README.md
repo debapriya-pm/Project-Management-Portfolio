@@ -46,6 +46,14 @@ An implementation case study focused on hospital technology deployment, clinical
 
 [Explore hospital platform implementation →](09-Hospital-Clinical-Platform-Implementation/)
 
+### 05 — Healthcare Implementation Portfolio Database
+
+A relational MySQL database project for tracking a multi-site healthcare implementation portfolio, including clinics, projects, implementation phases, tasks and milestones.
+
+**Deliverables:** database schema and sample data, entity relationship diagram, editable MySQL Workbench model, and a project overview covering SQL analysis and portfolio KPIs.
+
+[Explore the healthcare implementation database project →](12-Healthcare-Implementation-Portfolio/)
+
 ## Portfolio library
 
 | Area | Focus |
