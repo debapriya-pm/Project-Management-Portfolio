@@ -1,5 +1,7 @@
 # Project Charter — Global Biologic Commercial Readiness Study
 
+> **Portfolio demonstration document:** This charter is an illustrative planning artefact. Project scope, budget, respondent targets and success measures are sample assumptions for demonstrating programme governance; it is not a signed client charter or a record of independently verified delivery.
+
 ## Purpose
 Assess physician adoption potential, payer access requirements and patient-administration considerations for a newly approved biologic therapy ahead of commercial launch.
 
