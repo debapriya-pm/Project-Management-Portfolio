@@ -2,7 +2,7 @@
 
 <sub>Primary Tech Mahindra Program Manager – Strategic Program Office interview case study</sub>
 
-> **Portfolio simulation.** Detailed implementation simulation based on the 150-seat / 90-day BPO transition scenario in the interview guide. All scenario baselines, dates, targets and outcomes are illustrative unless independently verified.
+> **Portfolio case study.** This case study demonstrates project-management practices relevant to Salesforce CRM implementation and contact-centre transformation. It is informed by experience in customer service technology and operational delivery. The 150-seat / 90-day transition plan and its supporting project artefacts are independently developed portfolio materials; scenario baselines, dates, targets and outcomes are illustrative, not historical client results. Client-identifying details and proprietary information are not included.
 
 ## Project snapshot
 
@@ -73,4 +73,4 @@ A 12-point CSAT improvement from 74% would equal 86%. This is an illustration, n
 
 Explain the business problem, your PM approach, workstreams, dependencies, governance, risk decisions, pilot, go-live controls and BAU evidence. Distinguish project-management ownership from engineering, configuration and data-development tasks.
 
-**Do not present this simulation as a historical client delivery or report illustrative outcomes as achieved results unless you can substantiate them.**
+**Transparency note:** The implementation plan, scenario, schedules and supporting artefacts in this folder are portfolio demonstrations. They should not be represented as a signed client engagement or as evidence that the illustrative targets were achieved. Describe your actual TTEC responsibilities separately and accurately.
