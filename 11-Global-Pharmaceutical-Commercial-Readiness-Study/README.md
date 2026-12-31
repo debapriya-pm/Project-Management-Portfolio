@@ -1,5 +1,7 @@
 # Global Pharmaceutical Commercial Readiness & Physician Adoption Study
 
+> **Portfolio case study.** This example demonstrates healthcare market research programme management, including research planning, recruitment tracking, fieldwork coordination, quality controls and executive reporting. Supporting datasets, dashboards and performance figures use illustrative or sample data and should not be interpreted as independently verified client results. Client-identifying details and proprietary information are not disclosed.
+
 ## Project overview
 
 A 14-week, five-market commercial-readiness and physician-adoption research program for a newly approved biologic therapy. The study combines qualitative specialist and payer interviews with a quantitative physician survey to assess prescribing intent, access barriers and patient-administration considerations ahead of commercial launch.
@@ -67,4 +69,4 @@ The scenario reports that 78% of specialists rated efficacy superior to current 
 
 ## Portfolio context
 
-This is a portfolio case study based on a constructed project scenario. Budget, respondent counts, client context, findings and outcomes are illustrative scenario figures and are not independently verified claims about a real client engagement. No patient-identifiable information is included.
+This is a portfolio demonstration of programme-management methods and research reporting. Budget, respondent counts, client context, findings and outcomes shown in the supporting materials are illustrative/sample figures and are not independently verified claims about a real client engagement. No patient-identifiable information is included.
