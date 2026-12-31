@@ -1,5 +1,7 @@
 # Executive Findings and Commercial Recommendations
 
+> **Portfolio analysis note:** The findings and percentages below are illustrative/sample data used to demonstrate how research outputs can be synthesized into management recommendations. They are not independently verified client findings, clinical evidence or commercial forecasts.
+
 ## Physician efficacy perception
 **Finding:** 78% of specialists rated the efficacy profile superior to current standard of care.  
 **Risk:** Infection-related safety concerns were cited in a subset of responses.  
