@@ -1,6 +1,6 @@
 # Electronic Prior Authorization (ePA) Workflow Implementation
 
-> Secondary healthcare technology case study for interview discussion. Validate the actual project context, your personal responsibilities and all outcome figures before presenting this as a delivered engagement.
+> **Portfolio case study.** This example demonstrates healthcare technology implementation practices, including workflow coordination, stakeholder management, integration planning, testing and go-live readiness. Supporting project documentation includes illustrative planning assumptions and sample data for demonstration. When discussing professional experience, use only the project scope, responsibilities and outcomes you can personally substantiate.
 
 ## Business context
 
@@ -27,3 +27,8 @@ The interview scenario previously discussed uses 72 hours as the starting PA tur
 ## Interview positioning
 
 Use this as the secondary example to demonstrate healthcare workflow knowledge, clinical/administrative stakeholder coordination, integration dependency management, compliance awareness and operational change management. Be specific about what you personally managed and what technical teams delivered.
+
+
+## Portfolio transparency
+
+The workflow and supporting artefacts are provided to demonstrate an implementation approach. Scenario metrics and targets are illustrative unless supported by approved project records. Do not present sample figures as achieved client outcomes or imply responsibility for technical or clinical decisions owned by other teams.
