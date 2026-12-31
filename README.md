@@ -98,4 +98,4 @@ The numbered folders contain case studies, supporting documentation, datasets, d
 
 </div>
 
-> **Portfolio transparency:** Certain case studies use constructed scenarios and illustrative project data to demonstrate programme-management methods and artefact development. Scenario-based figures are identified within the relevant project documentation and should not be interpreted as independently verified client results.
+> **Portfolio confidentiality:** To respect client confidentiality and NDA obligations, client names, identifying details and proprietary information are not disclosed. Schedules, dashboards and figures may be anonymized, simplified or recreated using illustrative sample data. These materials demonstrate my project-management approach, PMO methods and use of delivery artefacts without exposing confidential client information; illustrative figures should not be interpreted as independently verified client results.
