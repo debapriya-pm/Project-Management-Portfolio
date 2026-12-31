@@ -1,5 +1,7 @@
 # ePA Implementation – Project Overview
 
+> **Portfolio demonstration:** This document illustrates an ePA workflow and the project-management activities that may support its implementation. It is not a specification of a particular client's deployed system. Actual standards, integrations, responsibilities and outcomes must be confirmed against the relevant project records.
+
 ## Problem
 
 Manual prior authorization workflows can require staff to move between EHR records, payer portals, phone calls and fax documents. This creates re-keying, delays, inconsistent status visibility and avoidable administrative effort.
